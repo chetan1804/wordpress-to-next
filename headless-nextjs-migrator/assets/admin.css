@@ -1,0 +1,411 @@
+/**
+ * Admin Styles for Headless WordPress → Next.js Migration Assistant
+ * 
+ * Additional styles that can be enqueued for enhanced admin experience
+ */
+
+/* Admin Page Container */
+.headless-nextjs-admin-wrapper {
+    background: #f0f0f1;
+    margin: 20px 20px 0 0;
+    padding: 20px;
+}
+
+/* Header Section */
+.headless-nextjs-header {
+    background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+    color: white;
+    padding: 30px;
+    border-radius: 8px;
+    margin-bottom: 20px;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+}
+
+.headless-nextjs-header h1 {
+    color: white;
+    margin: 0 0 10px 0;
+    font-size: 28px;
+    font-weight: 600;
+}
+
+.headless-nextjs-header p {
+    color: rgba(255, 255, 255, 0.9);
+    margin: 0;
+    font-size: 16px;
+}
+
+/* Section Container */
+.headless-nextjs-section {
+    background: white;
+    padding: 25px;
+    margin-bottom: 20px;
+    border-radius: 8px;
+    box-shadow: 0 1px 3px rgba(0, 0, 0, 0.1);
+}
+
+.headless-nextjs-section h2 {
+    margin-top: 0;
+    padding-bottom: 15px;
+    border-bottom: 2px solid #f0f0f1;
+    color: #1d2327;
+    font-size: 22px;
+}
+
+.headless-nextjs-section h3 {
+    color: #2c3338;
+    font-size: 18px;
+    margin-top: 25px;
+    margin-bottom: 15px;
+}
+
+/* Info Box */
+.headless-nextjs-info-box {
+    background: #f0f6fc;
+    border-left: 4px solid #2271b1;
+    padding: 20px;
+    margin: 20px 0;
+    border-radius: 4px;
+}
+
+.headless-nextjs-info-box h3 {
+    margin-top: 0;
+    color: #2271b1;
+    font-size: 18px;
+}
+
+.headless-nextjs-info-box p {
+    margin: 10px 0;
+    line-height: 1.6;
+}
+
+.headless-nextjs-info-box ul {
+    margin: 10px 0;
+    padding-left: 20px;
+}
+
+.headless-nextjs-info-box ul li {
+    margin: 8px 0;
+}
+
+/* Warning Box */
+.headless-nextjs-warning {
+    background: #fcf0f1;
+    border-left: 4px solid #d63638;
+    padding: 20px;
+    margin: 20px 0;
+    border-radius: 4px;
+}
+
+.headless-nextjs-warning p {
+    margin: 0;
+    color: #50575e;
+    line-height: 1.6;
+}
+
+.headless-nextjs-warning strong {
+    color: #d63638;
+}
+
+/* Success Box */
+.headless-nextjs-success {
+    background: #edfaef;
+    border-left: 4px solid #00a32a;
+    padding: 20px;
+    margin: 20px 0;
+    border-radius: 4px;
+}
+
+/* API Endpoints Display */
+.headless-nextjs-api-endpoints {
+    background: #f6f7f7;
+    border: 1px solid #dcdcde;
+    padding: 20px;
+    margin: 20px 0;
+    border-radius: 4px;
+    font-family: 'Courier New', Courier, monospace;
+}
+
+.headless-nextjs-api-endpoints code {
+    display: block;
+    padding: 8px 0;
+    color: #2271b1;
+    font-size: 14px;
+}
+
+.headless-nextjs-api-endpoints code strong {
+    color: #00a32a;
+    margin-right: 10px;
+}
+
+/* Code Block */
+.headless-nextjs-section pre {
+    background: #2d2d2d;
+    color: #f8f8f2;
+    padding: 20px;
+    border-radius: 4px;
+    overflow-x: auto;
+    margin: 15px 0;
+}
+
+.headless-nextjs-section pre code {
+    font-family: 'Courier New', Courier, monospace;
+    font-size: 13px;
+    line-height: 1.6;
+}
+
+/* Form Fields */
+.headless-nextjs-section .form-table {
+    margin-top: 20px;
+}
+
+.headless-nextjs-section .form-table th {
+    padding: 15px 10px 15px 0;
+    font-weight: 600;
+}
+
+.headless-nextjs-section .form-table td {
+    padding: 15px 10px;
+}
+
+.headless-nextjs-section .form-table input[type="text"] {
+    width: 100%;
+    max-width: 500px;
+    padding: 8px 12px;
+    font-size: 14px;
+}
+
+.headless-nextjs-section .form-table input[type="checkbox"] {
+    margin-right: 8px;
+}
+
+.headless-nextjs-section .form-table .description {
+    color: #646970;
+    font-size: 13px;
+    margin-top: 8px;
+    line-height: 1.5;
+}
+
+/* Buttons */
+.headless-nextjs-section .button-primary {
+    background: #2271b1;
+    border-color: #2271b1;
+    color: white;
+    text-decoration: none;
+    font-size: 14px;
+    padding: 8px 20px;
+    border-radius: 3px;
+    cursor: pointer;
+}
+
+.headless-nextjs-section .button-primary:hover {
+    background: #135e96;
+    border-color: #135e96;
+}
+
+.headless-nextjs-section .button-secondary {
+    background: white;
+    border-color: #2271b1;
+    color: #2271b1;
+}
+
+.headless-nextjs-section .button-secondary:hover {
+    background: #f6f7f7;
+}
+
+/* Status Badge */
+.headless-status-badge {
+    display: inline-block;
+    padding: 4px 12px;
+    border-radius: 12px;
+    font-size: 12px;
+    font-weight: 600;
+    margin-left: 10px;
+}
+
+.headless-status-badge.enabled {
+    background: #edfaef;
+    color: #00a32a;
+}
+
+.headless-status-badge.disabled {
+    background: #f0f0f1;
+    color: #646970;
+}
+
+/* Grid Layout for Cards */
+.headless-nextjs-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: 20px;
+    margin: 20px 0;
+}
+
+.headless-nextjs-card {
+    background: white;
+    padding: 20px;
+    border-radius: 8px;
+    border: 1px solid #dcdcde;
+}
+
+.headless-nextjs-card h3 {
+    margin-top: 0;
+    color: #1d2327;
+}
+
+/* Responsive Design */
+@media screen and (max-width: 768px) {
+    .headless-nextjs-admin-wrapper {
+        margin: 10px 10px 0 0;
+        padding: 10px;
+    }
+
+    .headless-nextjs-header {
+        padding: 20px;
+    }
+
+    .headless-nextjs-header h1 {
+        font-size: 22px;
+    }
+
+    .headless-nextjs-section {
+        padding: 15px;
+    }
+
+    .headless-nextjs-section pre {
+        padding: 15px;
+        font-size: 12px;
+    }
+
+    .headless-nextjs-grid {
+        grid-template-columns: 1fr;
+    }
+}
+
+/* Loading State */
+.headless-nextjs-loading {
+    display: inline-block;
+    width: 20px;
+    height: 20px;
+    border: 3px solid rgba(34, 113, 177, 0.3);
+    border-radius: 50%;
+    border-top-color: #2271b1;
+    animation: spin 1s ease-in-out infinite;
+}
+
+@keyframes spin {
+    to { transform: rotate(360deg); }
+}
+
+/* Tooltips */
+.headless-nextjs-tooltip {
+    position: relative;
+    display: inline-block;
+    cursor: help;
+}
+
+.headless-nextjs-tooltip .tooltiptext {
+    visibility: hidden;
+    width: 200px;
+    background-color: #1d2327;
+    color: white;
+    text-align: center;
+    border-radius: 6px;
+    padding: 8px;
+    position: absolute;
+    z-index: 1;
+    bottom: 125%;
+    left: 50%;
+    margin-left: -100px;
+    opacity: 0;
+    transition: opacity 0.3s;
+}
+
+.headless-nextjs-tooltip:hover .tooltiptext {
+    visibility: visible;
+    opacity: 1;
+}
+
+/* API Status Indicator */
+.api-status-indicator {
+    display: inline-block;
+    width: 10px;
+    height: 10px;
+    border-radius: 50%;
+    margin-right: 8px;
+}
+
+.api-status-indicator.active {
+    background: #00a32a;
+}
+
+.api-status-indicator.inactive {
+    background: #dba617;
+}
+
+.api-status-indicator.error {
+    background: #d63638;
+}
+
+/* Copy Button for Code */
+.code-copy-button {
+    position: relative;
+    float: right;
+    padding: 4px 10px;
+    font-size: 12px;
+    background: #f0f0f1;
+    border: 1px solid #dcdcde;
+    border-radius: 3px;
+    cursor: pointer;
+    margin-top: -10px;
+}
+
+.code-copy-button:hover {
+    background: #dcdcde;
+}
+
+/* Tab Navigation */
+.headless-nextjs-tabs {
+    border-bottom: 1px solid #dcdcde;
+    margin-bottom: 20px;
+}
+
+.headless-nextjs-tabs a {
+    display: inline-block;
+    padding: 10px 20px;
+    margin-right: 5px;
+    background: transparent;
+    border: 1px solid transparent;
+    border-bottom: none;
+    color: #2c3338;
+    text-decoration: none;
+}
+
+.headless-nextjs-tabs a:hover {
+    color: #2271b1;
+}
+
+.headless-nextjs-tabs a.active {
+    background: white;
+    border-color: #dcdcde;
+    color: #2271b1;
+    border-radius: 4px 4px 0 0;
+}
+
+/* Footer */
+.headless-nextjs-footer {
+    margin-top: 40px;
+    padding-top: 20px;
+    border-top: 1px solid #dcdcde;
+    color: #646970;
+    font-size: 13px;
+    text-align: center;
+}
+
+.headless-nextjs-footer a {
+    color: #2271b1;
+    text-decoration: none;
+}
+
+.headless-nextjs-footer a:hover {
+    text-decoration: underline;
+}
